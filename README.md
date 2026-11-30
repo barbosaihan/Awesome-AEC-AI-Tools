@@ -438,6 +438,7 @@ Business-support tools that can complement AEC firms' commercial workflows, sepa
 
 | Tool | Description |
 |------|-------------|
+| [Genaya](https://www.genaya.com) | AI receptionist that answers calls, texts and chats for contractors and other service businesses, with scheduling, CRM, estimates, invoices and payments in the same app. |
 | [More Good Reviews](https://moregoodreviews.com) | AI reputation management with automated email/SMS review requests, Google/Facebook sync, AI reply drafting, and MCP integration for Claude/Cursor. |
 
 ---

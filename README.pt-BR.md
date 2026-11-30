@@ -437,6 +437,7 @@ Ferramentas de apoio comercial que podem complementar a atuação de empresas AE
 
 | Ferramenta | Descrição |
 |------------|-----------|
+| [Genaya](https://www.genaya.com) | Recepcionista com IA que atende chamadas, mensagens de texto e chats para empreiteiros e outras empresas de serviços, com agendamento, CRM, orçamentos, faturas e pagamentos no mesmo aplicativo. |
 | [More Good Reviews](https://moregoodreviews.com) | Gestão de reputação com IA, pedidos automáticos de avaliações por email/SMS, sincronização com Google/Facebook, rascunhos de respostas e integração MCP para Claude/Cursor. |
 
 ---
