@@ -181,6 +181,7 @@ The MCP Servers listed here can be used with various compatible clients:
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | AI-native construction estimating platform. Bid intake, drawing takeoff with annotations, pricing, scheduling, quote PDF generation, and MCP server. MIT. | Open Source |
 | [jobsite-math](https://github.com/johnski9000/jobsite-math) | US construction calculators for AI agents: roof pitch, hip roof, concrete, gravel, brick, mortar, paint, drywall, deck boards, markup and hourly rate. Read-only MCP server (`npx jobsite-math-mcp`) with 11 tools, plus a zero-dependency TypeScript library. MIT. | Open Source |
 | [OpenTakeoff](https://github.com/Kentucky-ai/opentakeoff) | Open-source, browser-based takeoff engine a person or an AI agent drives the same way. One-click room detection, waste %, materials buy list, and an MCP server (`npx opentakeoff-mcp`) with 11 tools — every measurement records its scale and whether a person or agent made it. Apache-2.0. | Open Source |
+| [au-construction-ai-estimator](https://github.com/jeremy665/au-construction-ai-estimator) | Zero-dependency MIT Node.js CLI, ES module, and browser benchmark for Australian construction and civil tender quoting, 2% supplier price-drift margin leakage, 10% GST/retention splits, and ATO Mod-89 subcontractor ABN/licence checks. MIT. | Open Source |
 
 ### 📄 Documents & Files
 
