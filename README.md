@@ -405,6 +405,7 @@ We're building a collection of AEC-specific Skills and Rules. Topics we're looki
 | [BEXEL Manager](https://bexelmanager.com/) | 5D BIM management with 4D+5D simulations and AI. |
 | [OpenConstructionERP](https://openconstructionerp.com/) | Free, open-source construction estimation. 55K+ cost items, 21 languages, AI takeoff from PDFs/photos/CAD. |
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | AI-native bid workflow — intake, takeoff, pricing, scheduling, and branded PDF quotes. Open-source (MIT). |
+| [Dooza Trade Estimating Desk & BoQ Templates](https://www.dooza.ai/takeoff/templates) | MIT-licensed Excel BoQ & quantity takeoff templates (US CSI, AU ANZSMM, UK RICS NRM2) plus 10-hour PDF quantity takeoff desk. |
 
 ### 📋 Project Management & Planning
 
