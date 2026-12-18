@@ -120,6 +120,7 @@ Os MCP Servers listados aqui podem ser utilizados com diversos clientes compatí
 
 | Projeto | Descrição | Linguagem |
 |---------|-----------|-----------|
+| [DatumGuard](https://github.com/tjwnsdhfz/datumguard) | Faz a análise preliminar de pórticos 2D do Rhino/Grasshopper e reabre o DXF exportado para conferir as extremidades das barras e os IDs dos objetos de origem. | Python |
 | [FEA-MCP](https://github.com/greatapo/fea-mcp) | Servidor MCP para Análise por Elementos Finitos. API unificada para softwares FEA (suporte a ETABS e LUSAS). Modelagem geométrica, análise e pós-processamento. | Python |
 | [StructureClaw](https://github.com/structureclaw/structureclaw) | Workspace de engenharia estrutural assistido por IA. Workflow conversacional de linguagem natural até artefatos de análise com ciclo de rascunho, validação, análise e verificação de código. 35+ stars. | TypeScript / Python |
 | [Talk with Your ETABS Model (VIKTOR)](https://github.com/viktor-platform/talk-with-your-model) | Agente IA para modelos estruturais ETABS. Consulta de resultados, criação de heat maps, plotagem de deformadas e dimensionamento de fundações via linguagem natural. | Python |
