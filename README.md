@@ -120,6 +120,7 @@ The MCP Servers listed here can be used with various compatible clients:
 
 | Project | Description | Language |
 |---------|-------------|----------|
+| [DatumGuard](https://github.com/tjwnsdhfz/datumguard) | Screens 2D frames from Rhino/Grasshopper and reopens the exported DXF to check member endpoints and source object IDs. | Python |
 | [FEA-MCP](https://github.com/greatapo/fea-mcp) | MCP server for Finite Element Analysis. Unified API for FEA software (ETABS and LUSAS support). Geometric modeling, analysis, and post-processing. | Python |
 | [StructureClaw](https://github.com/structureclaw/structureclaw) | AI-assisted structural engineering workspace. Conversational workflow from natural language to analysis artifacts with draft, validate, analyze, and code-check loop. 35+ stars. | TypeScript / Python |
 | [Talk with Your ETABS Model (VIKTOR)](https://github.com/viktor-platform/talk-with-your-model) | AI agent for ETABS structural models. Query results, create heat maps, plot deformed shapes, and design pad foundations via natural language. | Python |
