@@ -60,6 +60,7 @@ The MCP Servers listed here can be used with various compatible clients:
 | [Zed Editor](https://zed.dev/) | [Zed x MCP](https://zed.dev/blog/mcp) |
 | [Continue](https://www.continue.dev/) | [Continue x MCP](https://blog.continue.dev/model-context-protocol) |
 | [Goose](https://block.github.io/goose/) | [Goose x MCP](https://block.github.io/goose/docs/getting-started/using-extensions) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
