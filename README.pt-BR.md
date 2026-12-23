@@ -428,6 +428,7 @@ Estamos construindo uma coleção de Skills e Rules específicas para AEC. Tópi
 | Ferramenta | Descrição |
 |------------|-----------|
 | [3D House Planner AI](https://www.3dhouseplanner.com/index5.php) | Renderização com IA no navegador para residências: reestiliza fotos de interiores, transforma esboços ou vistas do planejador 3D em renders fotorrealistas de interiores, fachadas e jardins, e gera vídeos de antes/depois. Roda via Puter.js com os créditos da conta Puter do usuário. |
+| [3Dstudio.co AI Render](https://3dstudio.co/tools/ai-render/) | Transforma uma captura de tela de modelo 3D, um esboço ou uma planta baixa em um render arquitetônico fotorrealista, com plugins para SketchUp, Revit, Rhino, Archicad e 3ds Max, apps no ChatGPT e no Claude, e um servidor MCP remoto (OAuth) em `https://app.3dstudio.co/api/mcp/auth`. Comercial, com 11 renders grátis sem cartão. |
 | [ArchitecturesAI](https://architecturesai.com/sketch-to-render-ai) | Renderização com IA a partir de esboços à mão, capturas do SketchUp/modelos conceituais ou fotos do local, mantendo o ponto de vista e permitindo ajustes por texto. Comercial, com teste gratuito. |
 | [OpenPencil](https://github.com/open-pencil/open-pencil) | Editor de design open-source com 90+ ferramentas IA, servidor MCP e export Tailwind CSS. |
 | [RoomLab.app](https://roomlab.app) | Transforma viewports do SketchUp, Revit ou CAD em renders fotorrealistas de interiores e exteriores, e redecora, mobilia virtualmente ou organiza fotos de ambientes. Comercial, com teste gratuito. |

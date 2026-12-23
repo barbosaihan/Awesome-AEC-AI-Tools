@@ -429,6 +429,7 @@ We're building a collection of AEC-specific Skills and Rules. Topics we're looki
 | Tool | Description |
 |------|-------------|
 | [3D House Planner AI](https://www.3dhouseplanner.com/index5.php) | Browser-based AI rendering for homes: restyles interior photos, turns sketches or 3D planner views into photorealistic interior, exterior and garden renders, and makes before/after videos. Runs on Puter.js with the user's Puter account credits. |
+| [3Dstudio.co AI Render](https://3dstudio.co/tools/ai-render/) | Turns a 3D model screenshot, sketch or floor plan into a photoreal architectural render, with plugins for SketchUp, Revit, Rhino, Archicad and 3ds Max, apps in ChatGPT and Claude, and a remote MCP server (OAuth) at `https://app.3dstudio.co/api/mcp/auth`. Commercial, with 11 free renders and no card. |
 | [ArchitecturesAI](https://architecturesai.com/sketch-to-render-ai) | AI render from a hand sketch, SketchUp/clay screenshot or site photo, kept in the same camera view and editable with text. Commercial, with a free trial. |
 | [OpenPencil](https://github.com/open-pencil/open-pencil) | Open-source design editor with 90+ AI tools, MCP server, and Tailwind CSS export. |
 | [RoomLab.app](https://roomlab.app) | Turns SketchUp, Revit or CAD viewports into photoreal interior and exterior renders, and restyles, virtually stages or declutters room photos. Commercial, with a free trial. |
