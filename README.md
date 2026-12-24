@@ -90,6 +90,7 @@ The MCP Servers listed here can be used with various compatible clients:
 | [That Open Engine (components)](https://github.com/ThatOpen/engine_components) | Open-source BIM toolkit — viewer, fragments, property management, spatial indexing, and more. Build full BIM web apps on Three.js. 624+ stars. | TypeScript |
 | [That Open Engine (clay)](https://github.com/ThatOpen/engine_clay) | Lightweight open-source BIM modelling engine for creating and editing 3D BIM geometry programmatically. | TypeScript |
 | [That Open Engine (fragments)](https://github.com/ThatOpen/engine_fragment) | High-performance 3D geometry engine optimized for loading and rendering large BIM models in the browser. 174+ stars. | TypeScript |
+| [HyperSeven CAD](https://github.com/dongyoun/hyperseven-cad-mcp) | MCP server and command line built into a free (closed-source) architecture CAD and BIM app for macOS and Windows. Models walls, doors, windows, stairs, roofs and rooms, and saves IFC, DWG and PDF drawing sets. The plugin and guide are MIT-licensed. | JavaScript (plugin) |
 
 ### 📐 IFC & openBIM
 
