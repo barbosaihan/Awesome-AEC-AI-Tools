@@ -434,6 +434,7 @@ We're building a collection of AEC-specific Skills and Rules. Topics we're looki
 | [RoomLab.app](https://roomlab.app) | Turns SketchUp, Revit or CAD viewports into photoreal interior and exterior renders, and restyles, virtually stages or declutters room photos. Commercial, with a free trial. |
 | [StructureClaw](https://github.com/structureclaw/structureclaw) | AI-assisted structural engineering workspace — natural language to analysis artifacts with validation and code-checking. |
 | [Structural LLaMA](https://github.com/joreilly86/structual_llama) | Open-source AI assistant for structural engineering built on Llama2-13b. Design guidance, Python code help, and code compliance. |
+| [TrueDraft CAD](https://www.truedraftcad.com) | Open-source (AGPL-3.0) browser 2D/3D architectural floor plan CAD with AI sketch-to-CAD tracing, live 3D cutaway walkthrough, material takeoffs, and scaled Blueprint PDF, AutoCAD R12 DXF, OBJ, and watertight STL export. |
 
 ### 🏢 Business Operations & Marketing
 

@@ -433,6 +433,7 @@ Estamos construindo uma coleção de Skills e Rules específicas para AEC. Tópi
 | [RoomLab.app](https://roomlab.app) | Transforma viewports do SketchUp, Revit ou CAD em renders fotorrealistas de interiores e exteriores, e redecora, mobilia virtualmente ou organiza fotos de ambientes. Comercial, com teste gratuito. |
 | [StructureClaw](https://github.com/structureclaw/structureclaw) | Workspace de engenharia estrutural assistido por IA — linguagem natural para artefatos de análise com validação e verificação de código. |
 | [Structural LLaMA](https://github.com/joreilly86/structual_llama) | Assistente IA open-source para engenharia estrutural baseado no Llama2-13b. Orientação de projeto, ajuda com Python e conformidade com normas. |
+| [TrueDraft CAD](https://www.truedraftcad.com) | CAD arquitetônico 2D/3D open-source (AGPL-3.0) no navegador com vetorização de esboços para CAD assistida por IA, visualização 3D em corte em tempo real, quantitativo de materiais e exportação em PDF escalado, AutoCAD R12 DXF, OBJ e STL para impressão 3D. |
 
 ### 🏢 Operações Comerciais e Marketing
 
