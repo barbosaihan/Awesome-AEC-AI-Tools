@@ -86,6 +86,7 @@ Os MCP Servers listados aqui podem ser utilizados com diversos clientes compatí
 | [Blender MCP](https://github.com/ahujasid/blender-mcp) | Servidor MCP para Blender com manipulação de objetos, materiais, geometry nodes, assets Poly Haven, Hunyuan3D e geração de modelos Hyper3D Rodin. 18.300+ stars. | Python |
 | [FreeCAD MCP (ContextForm)](https://github.com/contextform/freecad-mcp) | Controle do FreeCAD via IA — criação de sketches, operações 3D (extrusão, revolução, loft), design paramétrico e gestão de arquivos multi-formato. 65+ stars. | Python |
 | [FreeCAD Robust MCP](https://github.com/spkane/freecad-robust-mcp-and-more) | Servidor MCP robusto para FreeCAD com XML-RPC/JSON-RPC, modo headless, suporte Docker e ferramentas de gestão de documentos. 55+ stars. | Python |
+| [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) | Editor CAD-BIM com servidor MCP próprio. Agentes leem e editam modelos de edificações e exportam IFC. | Rust |
 | [OpenSCAD MCP Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) | Linguagem natural para modelos 3D paramétricos. Geração multi-view, IA de imagem (Gemini/Venice.ai), exportação multi-formato e integração com impressora 3D. 139+ stars. | Python |
 | [That Open Engine (components)](https://github.com/ThatOpen/engine_components) | Toolkit BIM open-source — viewer, fragments, gestão de propriedades, indexação espacial e mais. Construa apps BIM web completos com Three.js. 624+ stars. | TypeScript |
 | [That Open Engine (clay)](https://github.com/ThatOpen/engine_clay) | Engine BIM leve e open-source para criação e edição de geometria 3D BIM de forma programática. | TypeScript |
@@ -177,7 +178,7 @@ Os MCP Servers listados aqui podem ser utilizados com diversos clientes compatí
 | [BuildEngine](https://buildengine.ai/) | Gera estimativas de construção em 6 minutos (40x mais rápido). Simula processo construtivo completo, identifica escopos faltantes. | SaaS |
 | [BuildX Protocol](https://buildx.pro/) | 2.182 calculadoras de custos, IA para perguntas sobre custos de construção e marketplace de subempreiteiros. | SaaS |
 | [BEXEL Manager](https://bexelmanager.com/cost-estimator) | Gestão de custos 5D BIM. Simulações 4D+5D, quantitativos, análise de custos, fluxo de caixa e analytics com IA. | Software |
-| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Plataforma open-source de estimativa para construção. Takeoff com IA (16 provedores de LLM), 55K+ itens de custo, 21 idiomas, planejamento 4D/5D, viewer BIM. AGPL-3.0. | Open Source |
+| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Plataforma open-source de estimativa para construção. Takeoff com IA (16 provedores de LLM), 120.000+ itens de custo, 45 idiomas, planejamento 4D/5D, viewer BIM. AGPL-3.0. | Open Source |
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | Plataforma de estimativa de construção AI-native. Intake de licitações, takeoff de desenhos com anotações, precificação, cronograma, geração de PDF de propostas e servidor MCP. MIT. | Open Source |
 | [jobsite-math](https://github.com/johnski9000/jobsite-math) | Calculadoras de construção dos EUA para agentes de IA: inclinação de telhado, telhado de quatro águas, concreto, brita, tijolos, argamassa, tinta, drywall, tábuas de deck, markup e valor por hora. Servidor MCP somente leitura (`npx jobsite-math-mcp`) com 11 ferramentas, e uma biblioteca TypeScript sem dependências. MIT. | Open Source |
 
@@ -402,7 +403,7 @@ Estamos construindo uma coleção de Skills e Rules específicas para AEC. Tópi
 | [BuildEngine](https://buildengine.ai/) | Estimativas em 6 minutos simulando o processo construtivo. |
 | [BuildX Protocol](https://buildx.pro/) | 2.182 calculadoras de custos com IA para construção nos EUA. |
 | [BEXEL Manager](https://bexelmanager.com/) | Gestão 5D BIM com simulações 4D+5D e IA. |
-| [OpenConstructionERP](https://openconstructionerp.com/) | Estimativa de construção gratuita e open-source. 55K+ itens de custo, 21 idiomas, takeoff com IA de PDFs/fotos/CAD. |
+| [OpenConstructionERP](https://openconstructionerp.com/) | Estimativa de construção gratuita e open-source. 120.000+ itens de custo, 45 idiomas, takeoff com IA de PDFs/fotos/CAD. |
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | Workflow completo de licitação AI-native — intake, takeoff, precificação, cronograma e propostas em PDF. Open-source (MIT). |
 
 ### 📋 Gestão de Projetos & Planejamento
