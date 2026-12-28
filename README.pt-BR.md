@@ -409,6 +409,7 @@ Estamos construindo uma coleção de Skills e Rules específicas para AEC. Tópi
 
 | Ferramenta | Descrição |
 |------------|-----------|
+| [Panawe Construction Daily Report](https://panawe.com/en/tools/construction-daily-report) | Transforma o relato falado do fim do dia, ou um áudio ou vídeo enviado, em rascunho de diário de obra com equipe, serviços, clima, entregas e atrasos, para conferir e baixar em Word. Web, com plano gratuito. |
 | [Tekla 2026](https://www.tekla.com/) | Assistente IA para modelagem e desenhos de fabricação com linguagem natural. |
 | [Trimble Connect](https://connect.trimble.com/) | Plataforma cloud de colaboração com BCF 3.0 e sincronização em tempo real. |
 | [Speckle](https://speckle.systems/) | "Git para BIM" — colaboração open-source e interoperabilidade entre ferramentas AEC. |
