@@ -444,6 +444,7 @@ Business-support tools that can complement AEC firms' commercial workflows, sepa
 | [Genaya](https://www.genaya.com) | AI receptionist that answers calls, texts and chats for contractors and other service businesses, with scheduling, CRM, estimates, invoices and payments in the same app. |
 | [More Good Reviews](https://moregoodreviews.com) | AI reputation management with automated email/SMS review requests, Google/Facebook sync, AI reply drafting, and MCP integration for Claude/Cursor. |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Open-source (MIT), local-first AI team for macOS/Windows: a Commander agent coordinates 16 built-in specialists — e.g., turning team notes into client-ready presentations — while keeping project files on-device. |
+| [PayAppCheck](https://payappcheck.com) | Makes G702/G703-style construction pay applications in the browser, and checks the ones a contractor receives: an AI model reads the PDF or Excel file, and fixed rules work out every line, column and total again. |
 
 ---
 
